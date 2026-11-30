@@ -427,7 +427,7 @@ function Index() {
               Start with what needs to be true on the other side.
             </h2>
             <p className="mt-6 text-stone text-base md:text-lg leading-relaxed">
-              A raise, a sales motion, or a new line of business. We step in and carry the work to the finish.
+              A raise, a sales motion, or a new line of business. We step in and carry the work to the finish line.
             </p>
           </div>
           <MandateCatalog />
