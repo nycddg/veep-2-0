@@ -66,7 +66,7 @@ hey@veep.work
 
 ## Feeds
 
-202 pieces. Each URL is the canonical article.
+208 pieces. Each URL is the canonical article.
 
 - [AI Marketing Consultant: How It Works](https://www.veep.work/feeds/service/ai-marketing-consultant)
 - [AI Strategy Consulting for Enterprises](https://www.veep.work/feeds/service/ai-strategy-consulting-services)
@@ -217,6 +217,7 @@ hey@veep.work
 - [Marketing Operating Partners for Growth & GTM Execution](https://www.veep.work/feeds/service/fractional-cmo-service)
 - [Marketing Operations Consultant Consulting](https://www.veep.work/feeds/service/marketing-operations-consultant)
 - [Nonprofit Strategic Planning Consultant Services](https://www.veep.work/feeds/service/nonprofit-strategic-planning-consultant)
+- [One finance partner, three sponsor entities](https://www.veep.work/feeds/blog/finance-partner-three-sponsor-entities-case)
 - [Operating Model Design Consulting](https://www.veep.work/feeds/service/operating-model-consulting)
 - [Operating Partners for Small and Mid-Sized Businesses](https://www.veep.work/feeds/service/small-business-management-consulting-firms)
 - [Operating Support for Family Offices, Sponsors, and Lean PE](https://www.veep.work/feeds/blog/operating-support-for-family-offices-and-independent-sponsors)
