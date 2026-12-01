@@ -26,3 +26,7 @@ export const CONTACT_SOURCE_OPTIONS = CONTACT_SOURCE_VALUES.map((value) => ({
   value,
   label: CONTACT_SOURCE_LABELS[value],
 }));
+
+export function isContactSourceValue(value: unknown): value is ContactSourceValue {
+  return typeof value === "string" && (CONTACT_SOURCE_VALUES as readonly string[]).includes(value);
+}

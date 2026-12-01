@@ -4,7 +4,7 @@ import { z } from "zod";
 import { PageHero } from "@/components/site/PageHero";
 import { Check, Loader2 } from "lucide-react";
 import { submitContactInquiry } from "@/lib/wix-contact.functions";
-import { CONTACT_SOURCE_OPTIONS, CONTACT_SOURCE_VALUES } from "@/lib/contact-source";
+import { CONTACT_SOURCE_OPTIONS } from "@/lib/contact-source";
 import { ogImageMeta } from "@/lib/seo";
 
 const searchSchema = z.object({
@@ -63,7 +63,7 @@ function Page() {
     company: z.string().trim().max(200).optional(),
     role: z.string().trim().max(200).optional(),
     timing: z.string().trim().max(50).optional(),
-    source: z.enum(CONTACT_SOURCE_VALUES).optional().or(z.literal("")),
+    source: z.string().trim().max(50).optional(),
   });
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
