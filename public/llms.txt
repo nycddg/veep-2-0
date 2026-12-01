@@ -6,6 +6,8 @@ Veep is an operating partner platform, not a marketplace, staffing firm, or cons
 
 Veep (veep.work) is not affiliated with the HBO television series Veep.
 
+Veep is based in New York.
+
 ## Offers (public)
 
 - Advisory — from $3k/month
@@ -19,7 +21,9 @@ Veep (veep.work) is not affiliated with the HBO television series Veep.
 
 - Transparent, scoped, and built to flex as priorities shift.
 - Swap operators, add specialists or governed AI workflows, or scale capacity up or down as needed.
-- 30-day guarantee: if it isn't working in the first 30 days, we fix it, swap the operator, or you walk, with no fee owed for the remaining term.
+- 30-day guarantee: if it isn't working in the first 30 days, we fix it, swap the operator, or you walk, with no fee owed for the remaining term. Walking means you can exit the agreement; fees already paid are not refunded.
+- No placement fees, no setup fees, and no open-ended hourly billing.
+- Portfolio Capacity Audit for funds: free, 2 to 3 weeks.
 
 ## Pages
 
@@ -29,10 +33,13 @@ Veep (veep.work) is not affiliated with the HBO television series Veep.
 - [FAQ](https://www.veep.work/faq): Model, pricing, timing, AI workflows, roster
 - [For Funds](https://www.veep.work/for-portfolios): Portfolio operating platform for funds
 - [Agent Teams](https://www.veep.work/agent-teams): Operator-governed AI workflows inside a mandate. The operating partner owns the standard; you keep business approvals. Scoped to the mandate and priced transparently up front.
-- [Contact](https://www.veep.work/contact): Bring us the job / discovery / capacity audit
+- [Contact](https://www.veep.work/contact): Bring us the job / discovery / free capacity audit
 - [Join](https://www.veep.work/join): Apply to the operator network
 - [Meet Veep](https://www.veep.work/meetveep): Leave-behind overview (noindex)
-- [Feeds](https://www.veep.work/feeds): 42 blogs and 165 service pages
+- [Feeds](https://www.veep.work/feeds): 142 blogs and 165 service pages
+- [Fixed pricing, no hourly billing](https://www.veep.work/feeds/blog/fixed-price-fractional-executives-no-hourly-billing): Published rates and what they include
+- [How the 30-day guarantee works](https://www.veep.work/feeds/blog/fractional-executive-30-day-guarantee): Fix it, swap the operator, or walk; fees already paid are not refunded
+- [Marketplace vs. managed operating partner](https://www.veep.work/feeds/blog/fractional-marketplace-vs-operating-partner): Which model fits which job
 
 ## Contact
 

@@ -85,7 +85,7 @@ function Page() {
             },
             {
               eyebrow: "Meet Veep",
-              body: "Top firms invest more than capital. They deploy senior operators, playbooks, and technology to make companies stronger and more valuable. Veep puts that same firepower behind independent businesses and lean funds to grow revenue, expand margins, and withstand scrutiny.",
+              body: "Top firms invest more than capital. They deploy senior operators, playbooks, and technology to make companies stronger and more valuable. Veep puts that same firepower behind independent businesses and lean funds to grow revenue, expand margins, and withstand scrutiny. Veep is based in New York.",
             },
           ].map((row) => (
             <div

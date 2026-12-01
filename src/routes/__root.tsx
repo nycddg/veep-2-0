@@ -39,6 +39,7 @@ const orgSchema = {
   url: "https://www.veep.work",
   logo: "https://www.veep.work/assets/og-card.jpg",
   email: "hey@veep.work",
+  address: { "@type": "PostalAddress", addressLocality: "New York", addressRegion: "NY", addressCountry: "US" },
   founder: [
     { "@type": "Person", name: "Dave Garcia" },
     { "@type": "Person", name: "Jian Yang" },
