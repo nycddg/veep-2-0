@@ -4,6 +4,8 @@
 
 Veep is an operating partner platform, not a marketplace, staffing firm, or consulting body shop. Senior operators, repeatable playbooks, and operator-governed AI workflows (Agent Teams) deploy against a defined business outcome across finance, GTM, operations, product, people, technology, and strategy.
 
+Veep (veep.work) is not affiliated with the HBO television series Veep.
+
 ## Offers (public)
 
 - Advisory — from $3k/month
@@ -30,7 +32,7 @@ Veep is an operating partner platform, not a marketplace, staffing firm, or cons
 - [Contact](https://www.veep.work/contact): Bring us the job / discovery / capacity audit
 - [Join](https://www.veep.work/join): Apply to the operator network
 - [Meet Veep](https://www.veep.work/meetveep): Leave-behind overview (noindex)
-- [Feeds](https://www.veep.work/feeds): 37 blogs and 165 service pages
+- [Feeds](https://www.veep.work/feeds): 42 blogs and 165 service pages
 
 ## Contact
 

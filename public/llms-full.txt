@@ -2,6 +2,8 @@
 
 Veep (The Veep Group, LLC) is an operating partner platform. Independent businesses and lean funds hire Veep for senior operators, playbooks, and technology built to grow revenue, expand margins, and withstand scrutiny.
 
+Veep (veep.work) is not affiliated with the HBO television series Veep.
+
 ## Positioning
 
 - Public: operating partners for the job to be done
