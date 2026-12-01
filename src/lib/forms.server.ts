@@ -233,6 +233,7 @@ function buildHumanEmail(opts: {
   } else {
     add("Type", str(p.intentLabel) || kindLabel.replace(/^New /, ""));
     add("Timing", p.timing);
+    add("How they heard of Veep", p.sourceLabel || p.source);
     add("Company", p.company);
     add("Role", p.role);
     add("Outcome interest", p.outcome);

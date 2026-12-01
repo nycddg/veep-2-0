@@ -31,13 +31,21 @@ const orgSchema = {
   "@type": "Organization",
   name: "Veep",
   legalName: "The Veep Group, LLC",
+  alternateName: ["The Veep Group", "veep.work"],
   description:
     "Independent businesses and lean funds hire Veep for senior operators, playbooks, and technology built to grow revenue, expand margins, and withstand scrutiny. Scoped in 72 hours. Started in under 10 days. 30-day guarantee.",
+  disambiguatingDescription:
+    "Veep (veep.work) is an operating partner platform for independent businesses and lean funds. It is not affiliated with the HBO television series Veep.",
   url: "https://www.veep.work",
   logo: "https://www.veep.work/assets/og-card.jpg",
   email: "hey@veep.work",
+  founder: [
+    { "@type": "Person", name: "Dave Garcia" },
+    { "@type": "Person", name: "Jian Yang" },
+    { "@type": "Person", name: "Mark Newhouse" },
+  ],
   slogan: "Operating partners for the job to be done.",
-  sameAs: [] as string[],
+  sameAs: ["https://www.linkedin.com/company/veep/"],
 };
 
 function NotFoundComponent() {

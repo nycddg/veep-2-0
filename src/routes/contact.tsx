@@ -4,6 +4,7 @@ import { z } from "zod";
 import { PageHero } from "@/components/site/PageHero";
 import { Check, Loader2 } from "lucide-react";
 import { submitContactInquiry } from "@/lib/wix-contact.functions";
+import { CONTACT_SOURCE_OPTIONS } from "@/lib/contact-source";
 import { ogImageMeta } from "@/lib/seo";
 
 const searchSchema = z.object({
@@ -62,6 +63,7 @@ function Page() {
     company: z.string().trim().max(200).optional(),
     role: z.string().trim().max(200).optional(),
     timing: z.string().trim().max(50).optional(),
+    source: z.string().trim().max(50).optional(),
   });
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
@@ -83,6 +85,7 @@ function Page() {
       company: fd.get("company") ?? undefined,
       role: fd.get("role") ?? undefined,
       timing: fd.get("timing") ?? undefined,
+      source: fd.get("source") ?? undefined,
     });
     if (!parsed.success) {
       const fieldErrors: Record<string, string> = {};
@@ -111,6 +114,7 @@ function Page() {
           company: parsed.data.company ?? "",
           role: parsed.data.role ?? "",
           timing: parsed.data.timing ?? "",
+          source: parsed.data.source || undefined,
           intent: isAudit ? "audit" : "call",
           outcome: preselected ?? "",
         },
@@ -280,6 +284,16 @@ function Page() {
                           <option value="30-60">Inside 30 to 60 days</option>
                           <option value="90">Inside 90 days</option>
                           <option value="explore">Exploring</option>
+                        </select>
+                      </Field>
+                      <Field label="How did you hear about Veep?">
+                        <select name="source" className={inputCls} defaultValue="">
+                          <option value="">Select one (optional)</option>
+                          {CONTACT_SOURCE_OPTIONS.map((opt) => (
+                            <option key={opt.value} value={opt.value}>
+                              {opt.label}
+                            </option>
+                          ))}
                         </select>
                       </Field>
                     </div>
