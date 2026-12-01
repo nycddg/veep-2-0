@@ -31,6 +31,7 @@ const cols: readonly { title: string; links: readonly FooterLink[] }[] = [
       { kind: "route", to: "/agent-teams", label: "Agent Teams" },
       { kind: "route", to: "/faq", label: "Full FAQ" },
       { kind: "route", to: "/contact", label: "Contact" },
+      { kind: "href", href: "https://www.linkedin.com/company/veep/", label: "LinkedIn" },
     ],
   },
   {
@@ -83,8 +84,13 @@ export function SiteFooter() {
                         <span className="motion-underline">{l.label}</span>
                       </Link>
                     ) : l.kind === "href" ? (
-                      <a href={l.href} className="group motion-link inline-flex items-center min-h-11 text-sm text-cream/90 hover:text-cream">
+                      <a
+                        href={l.href}
+                        {...(l.href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                        className="group motion-link inline-flex items-center min-h-11 text-sm text-cream/90 hover:text-cream"
+                      >
                         <span className="motion-underline">{l.label}</span>
+                        {l.href.startsWith("http") && <span className="sr-only"> (opens in a new tab)</span>}
                       </a>
                     ) : (
                       <Link to={l.to} viewTransition className="group motion-link inline-flex items-center min-h-11 text-sm text-cream/90 hover:text-cream">

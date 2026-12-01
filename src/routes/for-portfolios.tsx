@@ -57,7 +57,7 @@ const tiers = [
 ];
 
 const steps = [
-  { n: "01", t: "Capacity Audit", d: "Over 2 to 3 weeks, we map upcoming transactions, leadership risks, and value-creation priorities across the portfolio." },
+  { n: "01", t: "Capacity Audit", d: "Free, over 2 to 3 weeks: we map upcoming transactions, leadership risks, and value-creation priorities across the portfolio." },
   { n: "02", t: "MSA signed once", d: "Master commercial terms, rate card, IP, and confidentiality are pre-agreed so portfolio companies activate without legal drag." },
   { n: "03", t: "SOW per company mandate", d: "When a company CEO agrees a mandate, we scope the outcome in 72 hours and start execution in under 10 days." },
   { n: "04", t: "Quarterly portfolio review", d: "We revisit the capacity map with fund leadership as deals close, priorities evolve, and new transitions approach." },
@@ -144,7 +144,15 @@ function Page() {
               Find the gaps before they become urgent introductions.
             </h2>
             <p className="mt-6 text-stone leading-relaxed">
-              Through a 2 to 3 week Portfolio Capacity Audit, we map leadership, functional, and workflow capacity against upcoming transactions, transitions, and value-creation plans across the next 6 to 12 months. You see which companies need what, when the work turns urgent, and where senior ownership is missing.
+              Through a free 2 to 3 week Portfolio Capacity Audit, we map leadership, functional, and workflow capacity against upcoming transactions, transitions, and value-creation plans across the next 6 to 12 months. You see which companies need what, when the work turns urgent, and where senior ownership is missing.
+            </p>
+            <p className="mt-6 text-stone leading-relaxed">
+              <a
+                href="/feeds/blog/operating-support-for-family-offices-and-independent-sponsors"
+                className="underline underline-offset-4 decoration-white/30 hover:decoration-white/70 text-cream"
+              >
+                How family offices, independent sponsors, and lean PE firms use Veep
+              </a>
             </p>
           </div>
           <div className="grid md:grid-cols-2 gap-x-8 md:gap-x-16 gap-y-10 md:gap-y-12 motion-hairline pt-12">
