@@ -136,7 +136,7 @@ function Page() {
         title={isAudit ? "Find portfolio gaps before they become urgent." : "What move needs to happen next?"}
         sub={
           isAudit
-            ? "A 2 to 3 week audit mapping leadership, functional, and workflow capacity across your portfolio, with recommended coverage by company."
+            ? "A free 2 to 3 week audit mapping leadership, functional, and workflow capacity across your portfolio, with recommended coverage by company."
             : "30-minute founder call. Reply within one business day. Operating engagements scoped in 72 hours and started in under 10 days."
         }
         primaryLabel={isAudit ? "Request the audit" : "Send inquiry"}
