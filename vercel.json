@@ -140,6 +140,226 @@
       "source": "/webinar",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/feeds/service/business-finance-consultant",
+      "destination": "/feeds/blog/financial-consultant-startups",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/digital-transformation-leader",
+      "destination": "/feeds/service/ai-strategy-consulting-services",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/executive-business-consulting",
+      "destination": "/feeds/blog/business-management-consultant",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/fractional-cmo-service",
+      "destination": "/feeds/blog/fractional-cmo",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/gtm-consultant",
+      "destination": "/feeds/blog/head-gtm",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/hire-finance-experts",
+      "destination": "/feeds/blog/hire-cfo",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/saas-fractional-cfo",
+      "destination": "/feeds/blog/fractional-cfos-startups",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/strategic-exit",
+      "destination": "/feeds/service/exit-strategy-consultant",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/fintech-consultant",
+      "destination": "/feeds/service/startup-financial-consulting",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/part-time-sales-leader",
+      "destination": "/feeds/blog/fractional-chief-revenue-officer",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/process-optimization-consultant",
+      "destination": "/feeds/blog/small-business-operations-consultant",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/small-business-cfo-services",
+      "destination": "/feeds/service/outsourced-cfo-services",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/cfo-services-los-angeles",
+      "destination": "/feeds/blog/hire-fractional-cfo",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/corporate-finance-advisory",
+      "destination": "/feeds/service/cfo-advisory",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/fractional-sales-leader",
+      "destination": "/feeds/blog/fractional-chief-revenue-officer",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/growth-advisors",
+      "destination": "/feeds/service/growth-advisor",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/human-capital-management-consultants",
+      "destination": "/feeds/service/people-operations-consultant",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/operating-model-consulting",
+      "destination": "/feeds/service/strategic-operations-consultant",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/revenue-growth-consulting",
+      "destination": "/feeds/blog/business-growth-consultant",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/strategic-consulting-services",
+      "destination": "/feeds/service/strategy-consulting-firms",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/business-consultant-agency",
+      "destination": "/feeds/service/small-business-consultant-services",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/consultants-demand",
+      "destination": "/feeds/blog/fractional-executives",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/fractional-cfo-indy",
+      "destination": "/feeds/blog/hire-fractional-cfo",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/management-strategic-consulting",
+      "destination": "/feeds/service/strategy-consulting-firms",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/organizational-change-consultants",
+      "destination": "/feeds/service/organizational-design-consultants",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/pricing-consultant",
+      "destination": "/feeds/blog/business-growth-consultant",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/startup-cfo",
+      "destination": "/feeds/blog/fractional-cfos-startups",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/startup-marketing-consulting",
+      "destination": "/feeds/blog/fractional-cmo-startups",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/business-advisor-small-businesses",
+      "destination": "/feeds/service/small-business-consultant-services",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/family-business-consultant",
+      "destination": "/feeds/service/family-business-consulting-group",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/operation-review",
+      "destination": "/feeds/blog/small-business-operations-consultant",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/ai-marketing-consultant",
+      "destination": "/feeds/service/growth-marketing-consultant",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/executive-financial-consulting",
+      "destination": "/feeds/service/cfo-advisory",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/hr-compliance-consultant",
+      "destination": "/feeds/service/hr-consultant-small-business",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/organizational-management-consulting",
+      "destination": "/feeds/service/management-advisory-services",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/process-mapping-consultant",
+      "destination": "/feeds/blog/small-business-operations-consultant",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/go-to-market-strategy-consultant",
+      "destination": "/feeds/blog/head-gtm",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/blog/fractional-cpo",
+      "destination": "/feeds/blog/fractional-executives",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/interim-management",
+      "destination": "/feeds/service/interim-executive-solutions",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/ipo-readiness",
+      "destination": "/feeds/service/ipo-consultant",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/interim-cfo-consulting",
+      "destination": "/feeds/service/hire-interim-cfo",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/interim-cfo-services",
+      "destination": "/feeds/service/hire-interim-cfo",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/blog/pitch-investors",
+      "destination": "/feeds/blog/raise-capital-startup-business",
+      "permanent": true
+    },
+    {
+      "source": "/feeds/service/fundraising-consulting-services",
+      "destination": "/feeds/blog/raise-capital-startup-business",
+      "permanent": true
     }
   ],
   "headers": [

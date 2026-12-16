@@ -152,14 +152,6 @@
     "date": "2026-08-28"
   },
   {
-    "slug": "fractional-cpo",
-    "category": "blog",
-    "title": "Fractional Chief Product Officer",
-    "excerpt": "Your founder is still triaging the backlog at midnight. Sales just promised a feature that doesn't exist. And your board is asking about product strategy in a way that makes it clear \"we're figuring it out\" won't cut it.",
-    "description": "Discover what a Fractional Chief Product Officer does, when your company needs one, and how much it costs. Get expert tips to hire the right fit today.",
-    "date": "2026-09-15"
-  },
-  {
     "slug": "fractional-executives",
     "category": "blog",
     "title": "Fractional Executives and C-Suites",
@@ -240,20 +232,12 @@
     "date": "2026-09-05"
   },
   {
-    "slug": "pitch-investors",
-    "category": "blog",
-    "title": "How to Pitch to Investors",
-    "excerpt": "Raising money comes down to a handful of minutes. Most founders get 2-5 minutes to make an impression before an investor decides whether to keep listening. Investors see hundreds of pitches a year, and only a fraction.",
-    "description": "Learn how to pitch to investors with confidence. Discover deck-building tips, investor evaluation criteria, and common mistakes to avoid. Start pitching smarter today!",
-    "date": "2026-08-20"
-  },
-  {
     "slug": "raise-capital-startup-business",
     "category": "blog",
-    "title": "Startup Funding: How to Raise Capital for a Business",
-    "excerpt": "Running out of money is the reason most startups die. A CB Insights review of 431 VC-backed startups that shut down since 2023 found that \"ran out of capital\" was cited in 70% of failures. That's not a US-only number.",
-    "description": "Learn how to raise startup capital with our complete guide to funding sources, funding rounds, and pitching investors. Avoid costly mistakes and fund smarter.",
-    "date": "2026-10-28"
+    "title": "How to Raise Capital for a Startup Company",
+    "excerpt": "Startups raise capital by matching a funding source to a stage and a milestone, then proving the story with a model, a cap table and a pitch investors can forward. Raise when you can tell that story from strength. If the numbers are not ready, fix the pack before you book the meetings.",
+    "description": "How startups raise capital: funding types, rounds, how much to raise, pitch decks, and fractional CFO prep before you talk to investors. Table and FAQs.",
+    "date": "2026-12-16"
   },
   {
     "slug": "raising-capital",
@@ -304,14 +288,6 @@
     "date": "2026-11-05"
   },
   {
-    "slug": "ai-marketing-consultant",
-    "category": "service",
-    "title": "AI Marketing Consultant: How It Works",
-    "excerpt": "Veep scopes the marketing mandate for founder-led companies and assigns vetted senior operators who combine agent-supported workflows with experienced go-to-market judgment. Instead of waiting on a permanent hire or.",
-    "description": "See how Veep puts senior operators on your urgent marketing work, with agent-supported workflows under operator judgment and hands-on ownership.",
-    "date": "2026-10-11"
-  },
-  {
     "slug": "ai-strategy-consulting-services",
     "category": "service",
     "title": "AI Strategy Consulting for Enterprises",
@@ -352,28 +328,12 @@
     "date": "2026-09-09"
   },
   {
-    "slug": "business-advisor-small-businesses",
-    "category": "service",
-    "title": "Small Business Advisors and Consulting Services",
-    "excerpt": "Senior operating ownership for the work that cannot wait. Veep scopes the mandate and assigns vetted operators who take ownership across finance, go-to-market, operations, product, people, fundraising, and strategy, so.",
-    "description": "Get senior operating ownership for finance, growth, operations, product, people, and strategy. Veep assigns vetted operators to urgent small business priorities.",
-    "date": "2026-11-11"
-  },
-  {
     "slug": "business-advisory-services",
     "category": "service",
     "title": "Business Advisory Services in Seattle",
     "excerpt": "Business advisory support for Seattle founders and leadership teams facing urgent finance, go-to-market, operations, product, people, fundraising, or strategy priorities. Veep scopes the mandate, assigns vetted senior.",
     "description": "Business advisory services in Seattle from Veep. Vetted senior operators own finance, strategy, operations, growth, and urgent business priorities.",
     "date": "2026-11-19"
-  },
-  {
-    "slug": "business-consultant-agency",
-    "category": "service",
-    "title": "Global Business Consulting Firm",
-    "excerpt": "Move critical work forward with senior operators who take ownership of urgent priorities across finance, go-to-market, operations, product, people, fundraising, and strategy. Veep helps founder-led, owner-led.",
-    "description": "Global business consulting from Veep assigns vetted senior operators to finance, GTM, operations, product, strategy, and urgent execution.",
-    "date": "2026-08-23"
   },
   {
     "slug": "business-consulting-michigan",
@@ -390,14 +350,6 @@
     "excerpt": "Build clarity, ownership, and momentum around your company’s most important priorities. This guide explains how strategic planning consulting can help founders and executive teams move from unresolved initiatives to.",
     "description": "Explore business strategic planning consulting for clearer priorities, senior operating ownership, and hands-on execution before a permanent executive hire.",
     "date": "2026-11-26"
-  },
-  {
-    "slug": "business-finance-consultant",
-    "category": "service",
-    "title": "Small Business Financial Consultant for Growing Companies",
-    "excerpt": "Veep puts senior financial and operating leadership around critical work without the delay or commitment of a permanent executive hire. We scope the finance mandate and assign vetted operators to own urgent priorities.",
-    "description": "Vetted senior financial operators for planning, reporting, fundraising, and urgent business priorities. Scoped in 72 hours, backed by a 30-day fit guarantee.",
-    "date": "2026-11-14"
   },
   {
     "slug": "business-growth-consulting-services",
@@ -504,14 +456,6 @@
     "date": "2026-09-01"
   },
   {
-    "slug": "cfo-services-los-angeles",
-    "category": "service",
-    "title": "Fractional CFO Services in Los Angeles",
-    "excerpt": "Fractional CFO support for Los Angeles founders and growth-stage companies that need senior financial ownership without immediately making a permanent executive hire. Veep scopes the finance mandate and assigns an.",
-    "description": "Fractional CFO Services in Los Angeles for founders needing senior financial leadership, fundraising support, and hands-on ownership without a permanent hire.",
-    "date": "2026-09-10"
-  },
-  {
     "slug": "cfo-services-omaha",
     "category": "service",
     "title": "Fractional CFO Services in Omaha",
@@ -526,14 +470,6 @@
     "excerpt": "Compare a chief marketing officer consultant with a fractional CMO and understand which model fits your company’s needs. Veep scopes the marketing mandate and assigns vetted senior operators who own go-to-market.",
     "description": "Compare a chief marketing officer consultant vs fractional CMO. Explore senior marketing leadership, hands-on execution, and ownership without permanent hiring.",
     "date": "2026-08-24"
-  },
-  {
-    "slug": "consultants-demand",
-    "category": "service",
-    "title": "Consultants On Demand: Senior Operating Capacity",
-    "excerpt": "Move critical work forward with vetted senior operators who take ownership of urgent priorities across finance, go-to-market, operations, product, people, fundraising, and strategy. Veep scopes the mandate and deploys.",
-    "description": "Get vetted senior operators for urgent finance, GTM, operations, product, people, fundraising, and strategy work with scoped mandates and a 30-day fit guarantee.",
-    "date": "2026-10-14"
   },
   {
     "slug": "consulting-cio",
@@ -568,14 +504,6 @@
     "date": "2026-11-02"
   },
   {
-    "slug": "corporate-finance-advisory",
-    "category": "service",
-    "title": "Corporate Finance Advisory Services",
-    "excerpt": "Veep scopes the finance mandate for founder-led and growing companies and assigns vetted senior operators to own urgent finance priorities, from fundraising and financial planning to high-stakes decisions. Instead of.",
-    "description": "Corporate finance advisory services from Veep assign vetted senior operators to fundraising, planning, analysis, and urgent finance work.",
-    "date": "2026-09-02"
-  },
-  {
     "slug": "cto-hire",
     "category": "service",
     "title": "Fractional CTO for Hire in 2026",
@@ -600,36 +528,12 @@
     "date": "2026-08-28"
   },
   {
-    "slug": "digital-transformation-leader",
-    "category": "service",
-    "title": "Digital Transformation Leaders",
-    "excerpt": "Move critical transformation work forward with experienced leaders who take ownership, align teams, and deliver measurable outcomes. Veep scopes the transformation mandate and assigns vetted senior operators across.",
-    "description": "Access vetted digital transformation leaders through Veep. Get senior ownership across technology, product, strategy, and operations without a permanent hire.",
-    "date": "2026-09-06"
-  },
-  {
     "slug": "due-diligence-consulting",
     "category": "service",
     "title": "Due Diligence Consulting 2026",
     "excerpt": "Make high-stakes decisions with greater clarity through senior operating expertise. Veep scopes the diligence mandate for founder-led, owner-led, investor-backed, and portfolio companies and assigns vetted operators to.",
     "description": "Due Diligence Consulting 2026 from Veep assigns vetted senior operators to finance, operations, strategy, and critical work with a 30-day fit guarantee.",
     "date": "2026-10-26"
-  },
-  {
-    "slug": "executive-business-consulting",
-    "category": "service",
-    "title": "Executive Business Consulting: Consultants",
-    "excerpt": "Move critical work forward with experienced executive consultants who bring senior judgment, hands-on ownership, and focused operating capacity to founder-led and growing companies. Veep scopes the mandate and assigns.",
-    "description": "Executive business consulting from Veep assigns vetted senior operators for hands-on ownership across finance, strategy, operations, and growth.",
-    "date": "2026-09-28"
-  },
-  {
-    "slug": "executive-financial-consulting",
-    "category": "service",
-    "title": "Executive Financial Consulting Services",
-    "excerpt": "Veep scopes the finance mandate for founder-led and growth-stage companies and assigns vetted senior operators to own urgent finance priorities, from strategic decisions to hands-on execution. Get experienced leadership.",
-    "description": "Executive financial consulting services from Veep assign vetted senior operators to hands-on finance, fundraising, strategy, and urgent business priorities.",
-    "date": "2026-09-29"
   },
   {
     "slug": "executive-management-consultants",
@@ -672,14 +576,6 @@
     "date": "2026-09-11"
   },
   {
-    "slug": "family-business-consultant",
-    "category": "service",
-    "title": "Family Business Consultants for Confident Growth",
-    "excerpt": "Veep helps multi-generational family-owned businesses move critical work forward with experienced operating partners who take ownership of urgent priorities. From succession planning and leadership transitions to.",
-    "description": "Family Business Consultants from Veep provide senior operators for succession planning, leadership transitions, strategy, and execution without an immediate permanent hire.",
-    "date": "2026-09-08"
-  },
-  {
     "slug": "family-business-consulting-group",
     "category": "service",
     "title": "Family Business Consulting and Group",
@@ -694,14 +590,6 @@
     "excerpt": "Make high-stakes transactions easier to evaluate with focused financial due diligence and transaction advisory support. Veep connects founder-led, owner-led, investor-backed, and portfolio companies with senior.",
     "description": "Financial due diligence and transaction advisory support from Veep. Vetted senior operators own critical work through scoped mandates and hands-on execution.",
     "date": "2026-09-03"
-  },
-  {
-    "slug": "fintech-consultant",
-    "category": "service",
-    "title": "Fintech Consultant Services for Critical Growth",
-    "excerpt": "Veep scopes the mandate for founder-led and growth-stage companies and assigns vetted senior operators to own urgent finance, strategy, operations, technology, and fundraising priorities. Instead of waiting for a.",
-    "description": "Fintech consultant services from Veep assign vetted senior operators to finance, technology, strategy, fundraising, and execution work.",
-    "date": "2026-08-24"
   },
   {
     "slug": "fractional-cdo",
@@ -766,14 +654,6 @@
     "excerpt": "Senior financial leadership without committing to a permanent executive hire. Veep scopes the finance mandate for Houston startups, growing companies, and owner-led businesses, then assigns vetted operators to own.",
     "description": "Find fractional CFO services in Houston through Veep. Get vetted senior finance operators for advisory, project, or ongoing support without a permanent hire.",
     "date": "2026-10-16"
-  },
-  {
-    "slug": "fractional-cfo-indy",
-    "category": "service",
-    "title": "Fractional CFO Services in Indianapolis",
-    "excerpt": "Senior financial leadership without waiting for a permanent hire. Veep scopes the finance mandate for Indianapolis companies and assigns vetted operators to own urgent finance priorities, improve visibility, support.",
-    "description": "Find fractional CFO services in Indianapolis with Veep. Access vetted senior operators for finance, planning, fundraising, and urgent priorities without a permanent hire.",
-    "date": "2026-09-05"
   },
   {
     "slug": "fractional-cfo-kansas-city",
@@ -864,14 +744,6 @@
     "date": "2026-09-10"
   },
   {
-    "slug": "fractional-cmo-service",
-    "category": "service",
-    "title": "Marketing Operating Partners for Growth & GTM Execution",
-    "excerpt": "Senior marketing leaders who step in to carry go-to-market resets, demand discipline, and offer positioning through live delivery, then hand off working systems to your internal team.",
-    "description": "Veep deploys senior marketing operating partners for GTM resets, positioning, and commercial cadence. Scoped in 72 hours, started in under 10 days.",
-    "date": "2026-09-29"
-  },
-  {
     "slug": "fractional-cxo",
     "category": "service",
     "title": "Fractional CxO Hire for Faster Growth",
@@ -936,14 +808,6 @@
     "date": "2026-09-02"
   },
   {
-    "slug": "fractional-sales-leader",
-    "category": "service",
-    "title": "Fractional Sales Leader Management",
-    "excerpt": "Experienced sales leadership without waiting for a permanent executive hire. Veep scopes the revenue mandate and assigns vetted senior operators to own go-to-market priorities, improve execution, and make revenue more.",
-    "description": "Get fractional sales leader management from vetted senior operators. Veep provides hands-on go-to-market ownership, scoped mandates, and a 30-day fit guarantee.",
-    "date": "2026-09-26"
-  },
-  {
     "slug": "fractional-strategist",
     "category": "service",
     "title": "Fractional Strategist for Executives",
@@ -976,22 +840,6 @@
     "date": "2026-10-22"
   },
   {
-    "slug": "fundraising-consulting-services",
-    "category": "service",
-    "title": "Company Fundraising & Capital Readiness Operating Partners",
-    "excerpt": "Strategic finance operating partners who build institutional 3-year models, unit-economic reporting, and diligence packs so founders and CEOs walk into equity or debt raises prepared.",
-    "description": "Prepare for an equity or debt raise with a Veep finance operating partner. Models, diligence packs, and investor prep scoped inside 72 hours.",
-    "date": "2026-12-01"
-  },
-  {
-    "slug": "go-to-market-strategy-consultant",
-    "category": "service",
-    "title": "Go-to-Market Strategy Consultant",
-    "excerpt": "Move critical go-to-market work forward with a vetted senior operator who owns priorities, sharpens execution, and builds momentum before a permanent executive hire is made. Veep scopes the revenue mandate and assigns.",
-    "description": "Find a senior go-to-market strategy consultant through Veep. A vetted operator owns the revenue mandate, backed by a 30-day fit guarantee.",
-    "date": "2026-10-21"
-  },
-  {
     "slug": "growth-advisor",
     "category": "service",
     "title": "Business Growth Advisors for US Companies",
@@ -1000,36 +848,12 @@
     "date": "2026-08-26"
   },
   {
-    "slug": "growth-advisors",
-    "category": "service",
-    "title": "Growth Advisor for High-Impact Growth",
-    "excerpt": "Move your highest-priority growth work forward with senior operating ownership scoped to your company, urgency, and business context. Veep scopes the mandate for founders and CEOs and assigns vetted operators who own.",
-    "description": "Get senior growth operating ownership scoped to your priority, stage, and urgency. Veep provides hands-on execution, scoped mandates, and a 30-day fit guarantee.",
-    "date": "2026-09-11"
-  },
-  {
     "slug": "growth-marketing-consultant",
     "category": "service",
     "title": "Growth Marketing Consultants for Business Growth",
     "excerpt": "Senior growth marketing support for the priorities that matter most. Veep scopes the growth mandate for founder-led, owner-led, investor-backed, and portfolio companies, then assigns vetted operators to own go-to-market.",
     "description": "Find growth marketing consultants through Veep's vetted senior operators. Get ownership of go-to-market priorities, scoped mandates, and a 30-day fit guarantee.",
     "date": "2026-09-29"
-  },
-  {
-    "slug": "gtm-consultant",
-    "category": "service",
-    "title": "GTM Strategy Consultants",
-    "excerpt": "Move your go-to-market priorities forward with senior operators who take ownership of critical work, not just provide recommendations. Veep scopes the revenue mandate and assigns vetted GTM leaders to clarify strategy.",
-    "description": "GTM strategy consultants from Veep help founders move critical commercial work forward with vetted senior operators, scoped mandates, and a 30-day fit guarantee.",
-    "date": "2026-10-28"
-  },
-  {
-    "slug": "hire-finance-experts",
-    "category": "service",
-    "title": "Hire Finance Experts On Demand",
-    "excerpt": "Move critical finance work forward with vetted senior operators who take ownership when your company cannot afford to wait for a permanent hire. Veep scopes the finance mandate and assigns experienced finance leaders to.",
-    "description": "Hire vetted finance experts through Veep for hands-on ownership, mandates scoped in 72 hours, and a 30-day fit guarantee for critical work.",
-    "date": "2026-08-20"
   },
   {
     "slug": "hire-fractional",
@@ -1050,18 +874,10 @@
   {
     "slug": "hire-interim-cfo",
     "category": "service",
-    "title": "Hire an Interim CFO for Critical Growth",
-    "excerpt": "Bring experienced financial leadership into the business before a permanent CFO is in place. Veep scopes the finance mandate, from forecasting and reporting to fundraising readiness and cash planning, and assigns a.",
-    "description": "Hire an interim CFO through Veep’s vetted senior operators. Get finance leadership for forecasting, reporting, fundraising, and urgent priorities.",
-    "date": "2026-09-01"
-  },
-  {
-    "slug": "hr-compliance-consultant",
-    "category": "service",
-    "title": "HR Compliance Consulting Services",
-    "excerpt": "Navigate complex employment obligations with practical HR compliance consulting designed for growing organizations. Veep scopes the compliance mandate and assigns vetted senior operators to own people priorities.",
-    "description": "Get senior HR compliance consulting for policy, people, and organizational priorities. Veep offers senior operators, scoped mandates, and a 30-day fit guarantee.",
-    "date": "2026-08-23"
+    "title": "Hire an Interim CFO: PE-Backed Finance Leadership",
+    "excerpt": "An interim CFO is a senior finance leader who takes the seat full-time for a defined period: a resignation gap, a close, a raise, an integration, or the months after a sponsor buys the company. Hire one when the function cannot wait for a search. If you need CFO-level judgment a few days a month, that is a fractional CFO, not an interim.",
+    "description": "Need an interim CFO with PE experience? See what they do, how they differ from fractional CFOs, and when sponsor-backed companies should hire one.",
+    "date": "2026-12-16"
   },
   {
     "slug": "hr-consultant-small-business",
@@ -1080,36 +896,12 @@
     "date": "2026-11-22"
   },
   {
-    "slug": "human-capital-management-consultants",
-    "category": "service",
-    "title": "Human Capital Management Consultants and Services",
-    "excerpt": "Veep helps founder-led and growth-stage companies move critical people and organizational work forward with vetted senior operators. From people leadership and organizational priorities to broader operating challenges.",
-    "description": "Human Capital Management Consultants and Services from Veep assign vetted senior operators to people priorities and execution.",
-    "date": "2026-08-21"
-  },
-  {
     "slug": "interim-ceo",
     "category": "service",
     "title": "Hire Interim CEO Operators With Confidence",
     "excerpt": "Veep helps founder-led and investor-backed companies put an interim CEO in place who owns urgent decisions, stabilizes execution, and keeps critical initiatives moving. Rather than waiting through a lengthy executive.",
     "description": "Hire an interim CEO through Veep’s vetted senior operators. Get the leadership mandate scoped in 72 hours, and a 30-day fit guarantee.",
     "date": "2026-11-22"
-  },
-  {
-    "slug": "interim-cfo-consulting",
-    "category": "service",
-    "title": "Interim CFO Consulting Services",
-    "excerpt": "Keep critical finance work moving without waiting for a permanent executive hire. Veep scopes the finance mandate and assigns vetted senior operators to own urgent priorities, improve financial visibility, support.",
-    "description": "Get interim CFO consulting from vetted senior operators. Veep provides hands-on finance leadership for fundraising, reporting, analysis, and urgent priorities.",
-    "date": "2026-11-18"
-  },
-  {
-    "slug": "interim-cfo-services",
-    "category": "service",
-    "title": "Interim CFO Services for Growth",
-    "excerpt": "When finance priorities cannot wait for a permanent hire, Veep scopes the finance mandate and assigns a vetted senior operator to own it. Our interim CFO services bring practical financial leadership to forecasting.",
-    "description": "Get interim CFO services from vetted senior operators who own forecasting, cash planning, reporting, and finance priorities. Scoped in 72 hours with a 30-day fit guarantee.",
-    "date": "2026-09-08"
   },
   {
     "slug": "interim-chief-technology-officer",
@@ -1168,14 +960,6 @@
     "date": "2026-10-10"
   },
   {
-    "slug": "interim-management",
-    "category": "service",
-    "title": "Interim Management Services That Keep Work Moving",
-    "excerpt": "Veep scopes the mandate for founder-led and investor-backed companies and deploys vetted senior operators who take ownership of critical work. From finance and go-to-market to product, people, and strategy, our interim.",
-    "description": "Veep provides interim management services with vetted senior operators for finance, GTM, operations, product, people, and strategy. Scoped in 72 hours.",
-    "date": "2026-10-10"
-  },
-  {
     "slug": "interim-management-consulting",
     "category": "service",
     "title": "Interim Management and Consulting Services",
@@ -1194,18 +978,10 @@
   {
     "slug": "ipo-consultant",
     "category": "service",
-    "title": "IPO Advisory Services for Growth Companies",
-    "excerpt": "Prepare for the demands of an IPO with senior operating ownership across finance, strategy, fundraising, people, and execution. Veep scopes the transaction readiness mandate for founder-led and investor-backed companies.",
-    "description": "IPO Advisory Services from Veep assign vetted senior operators to finance, strategy, fundraising, and critical execution without a permanent hire.",
-    "date": "2026-11-12"
-  },
-  {
-    "slug": "ipo-readiness",
-    "category": "service",
-    "title": "IPO Readiness Advisory Services",
-    "excerpt": "Prepare your company for the demands of going public with senior operating ownership across finance, strategy, operations, people, fundraising, and execution. Veep scopes the IPO readiness mandate and assigns vetted.",
-    "description": "Prepare for IPO demands with Veep’s senior operating ownership across finance, strategy, operations, fundraising, and people. Operators own critical work.",
-    "date": "2026-08-26"
+    "title": "IPO Consultant: Advisers, Readiness, Follow-On Offers",
+    "excerpt": "An IPO consultant or adviser helps a private company prepare to sell shares to the public for the first time, then keeps the finance, reporting and operating work moving through listing and the first year as a public company. Hire one when the path is real and nobody senior owns the readiness work. If you already know the gaps and need someone inside the business to close them, hire an operator.",
+    "description": "Hiring IPO consultants or advisers? See what they do before, during and after going public, including follow-on offerings, plus a comparison table.",
+    "date": "2026-12-16"
   },
   {
     "slug": "ma-integration-consulting",
@@ -1222,14 +998,6 @@
     "excerpt": "Veep’s Management Advisory Services scope the mandate for founder-led and growth-stage companies and assign vetted senior operators to own urgent priorities across finance, go-to-market, operations, product, people.",
     "description": "Management Advisory Services from Veep assign vetted senior operators to urgent priorities, with scoped mandates, outcome ownership, and a 30-day fit guarantee.",
     "date": "2026-10-23"
-  },
-  {
-    "slug": "management-strategic-consulting",
-    "category": "service",
-    "title": "Strategic Management and Strategy Consulting",
-    "excerpt": "Move critical priorities forward with senior operators who bring strategic judgment and hands-on ownership to finance, go-to-market, operations, product, people, fundraising, and strategy. Veep helps founder-led and.",
-    "description": "Strategic management and strategy consulting from Veep assigns vetted senior operators for hands-on ownership, scoped mandates, and faster execution.",
-    "date": "2026-11-18"
   },
   {
     "slug": "marketing-consultant-small-business",
@@ -1264,44 +1032,12 @@
     "date": "2026-09-23"
   },
   {
-    "slug": "operating-model-consulting",
-    "category": "service",
-    "title": "Operating Model Design Consulting",
-    "excerpt": "Design a clearer operating model for growing companies with senior operators who turn priorities into accountable execution. Veep helps founders and leadership teams clarify ownership, strengthen workflows, and move.",
-    "description": "Operating Model Design Consulting from Veep gives growing companies senior operators who clarify ownership, strengthen execution, and move critical work forward.",
-    "date": "2026-11-17"
-  },
-  {
-    "slug": "operation-review",
-    "category": "service",
-    "title": "Operational Reviews For Clearer Execution",
-    "excerpt": "An operational review brings clarity to the work slowing your company down. Veep scopes the mandate, assigns a vetted senior Operating Partner to assess priorities and clarify ownership, and owns delivery across.",
-    "description": "Operational reviews from Veep clarify priorities, assign ownership, and move critical work forward with vetted senior operators across North America and Europe.",
-    "date": "2026-11-10"
-  },
-  {
-    "slug": "organizational-change-consultants",
-    "category": "service",
-    "title": "Change Management Consulting",
-    "excerpt": "Move critical change initiatives forward with senior operators who take ownership, align teams, and turn strategy into execution. Veep connects founder-led, owner-led, investor-backed, and portfolio companies with.",
-    "description": "Change Management Consulting from Veep assigns vetted senior operators for organizational alignment, execution, leadership transitions, and critical initiatives.",
-    "date": "2026-09-19"
-  },
-  {
     "slug": "organizational-design-consultants",
     "category": "service",
     "title": "Organizational Design Consulting Consultants",
     "excerpt": "Veep helps founder-led and growth-stage companies clarify ownership, strengthen operating capacity, and move critical organizational work forward. Vetted senior operators step into finance, go-to-market, operations.",
     "description": "Organizational design consulting consultants from Veep help US companies clarify ownership, strengthen teams, and execute critical work with vetted senior operators.",
     "date": "2026-08-26"
-  },
-  {
-    "slug": "organizational-management-consulting",
-    "category": "service",
-    "title": "Organizational and Management Consulting",
-    "excerpt": "Move critical work forward with experienced operating partners who take ownership of finance, go-to-market, operations, product, people, fundraising, and strategy. Veep scopes the mandate and deploys senior execution.",
-    "description": "Organizational and management consulting from Veep assigns vetted senior operators to urgent priorities through scoped mandates and hands-on ownership.",
-    "date": "2026-10-20"
   },
   {
     "slug": "outsource-hr-services",
@@ -1384,44 +1120,12 @@
     "date": "2026-10-29"
   },
   {
-    "slug": "part-time-sales-leader",
-    "category": "service",
-    "title": "Part-Time Sales Leader for Growth",
-    "excerpt": "Bring experienced sales leadership into your business without waiting for a permanent executive hire. Veep scopes the revenue mandate, assigns a vetted senior operator to own go-to-market priorities and sales execution.",
-    "description": "Add a vetted part-time sales leader through Veep. Get hands-on go-to-market ownership, a mandate scoped in 72 hours, and a 30-day fit guarantee.",
-    "date": "2026-11-10"
-  },
-  {
     "slug": "people-operations-consultant",
     "category": "service",
     "title": "People Operations Consulting That Drives Ownership",
     "excerpt": "Senior ownership for your people function without waiting on a permanent executive hire. Veep scopes the people mandate and assigns vetted operators to lead urgent people priorities, strengthen teams and systems, and.",
     "description": "Veep provides People Operations Consulting with vetted senior operators who own urgent work. Get the mandate scoped within 72 hours and deploy in under 10 days.",
     "date": "2026-10-14"
-  },
-  {
-    "slug": "pricing-consultant",
-    "category": "service",
-    "title": "Pricing Strategy Consultants",
-    "excerpt": "Veep helps founder-led and growth-stage companies make sharper pricing decisions with senior operators who own the work, not just deliver recommendations. From pricing model design and packaging to engagement economics.",
-    "description": "Pricing strategy consultants for companies refining models, packaging, and commercial decisions. Veep provides senior operators and hands-on ownership.",
-    "date": "2026-11-05"
-  },
-  {
-    "slug": "process-mapping-consultant",
-    "category": "service",
-    "title": "Process Mapping and Improvement Consultants",
-    "excerpt": "Veep helps founder-led and growth-stage companies clarify ownership, map critical workflows, and improve how work gets done. Vetted senior operators step into finance, go-to-market, operations, product, people.",
-    "description": "Process mapping and improvement consultants for founder-led companies. Veep assigns vetted senior operators to clarify ownership and move critical work forward.",
-    "date": "2026-10-09"
-  },
-  {
-    "slug": "process-optimization-consultant",
-    "category": "service",
-    "title": "Business Process Optimization Consultants",
-    "excerpt": "Move critical work forward with senior operators who take ownership of urgent finance, go-to-market, operations, product, people, fundraising, and strategy priorities. Veep scopes the mandate and assigns vetted.",
-    "description": "Business Process Optimization Consultants from Veep provide senior operators for urgent priorities, scoped mandates, hands-on ownership, and a 30-day fit guarantee.",
-    "date": "2026-09-10"
   },
   {
     "slug": "professional-business-valuation",
@@ -1432,36 +1136,12 @@
     "date": "2026-09-08"
   },
   {
-    "slug": "revenue-growth-consulting",
-    "category": "service",
-    "title": "Revenue Growth Management Consulting",
-    "excerpt": "Move revenue-critical work forward with senior operators who take ownership of growth, go-to-market, pricing, and commercial priorities. Veep scopes the revenue mandate for founder-led and growth-stage companies and.",
-    "description": "Revenue Growth Management Consulting from Veep assigns senior operators for go-to-market ownership, repeatable revenue, and measurable progress.",
-    "date": "2026-11-04"
-  },
-  {
     "slug": "revenue-operations-consulting",
     "category": "service",
     "title": "Revenue Operations & Commercial Cadence Operating Partners",
     "excerpt": "Senior commercial and operations partners who install pipeline stages, forecast discipline, pricing rules, and weekly revenue cadence so growth stops depending on the founder closing deals.",
     "description": "Install pipeline discipline, pricing rules, and weekly forecast cadence with a Veep commercial operating partner. Scoped in 72 hours, 30-day guarantee.",
     "date": "2026-09-09"
-  },
-  {
-    "slug": "saas-fractional-cfo",
-    "category": "service",
-    "title": "SaaS Fractional CFO for Growth",
-    "excerpt": "Senior finance leadership without waiting for a permanent executive hire. Veep scopes the SaaS finance mandate and assigns vetted operators to own forecasting, financial decisions, fundraising readiness, and other.",
-    "description": "Find a SaaS fractional CFO through Veep’s invite-only senior operators. Get senior finance leadership scoped to your mandate and a 30-day fit guarantee.",
-    "date": "2026-09-30"
-  },
-  {
-    "slug": "small-business-cfo-services",
-    "category": "service",
-    "title": "CFO Services for Small Business and Startups",
-    "excerpt": "Senior financial leadership without committing to a permanent executive hire. Veep scopes the finance mandate and assigns vetted operators to own forecasting, financial planning, fundraising readiness, reporting, and.",
-    "description": "CFO services for small businesses and startups from Veep. Senior operators own financial planning, fundraising, reporting, and urgent priorities.",
-    "date": "2026-10-16"
   },
   {
     "slug": "small-business-consultant-services",
@@ -1488,14 +1168,6 @@
     "date": "2026-09-25"
   },
   {
-    "slug": "startup-cfo",
-    "category": "service",
-    "title": "Startup CFO Success for Growing Companies",
-    "excerpt": "Build stronger financial visibility, make confident decisions, and keep critical finance work moving with senior operating ownership. Veep scopes the finance mandate and deploys CFO-level capacity, without an early.",
-    "description": "Achieve startup CFO success with Veep’s vetted senior operators for finance, forecasting, fundraising, and strategic priorities, without a permanent hire.",
-    "date": "2026-09-21"
-  },
-  {
     "slug": "startup-experts",
     "category": "service",
     "title": "Experts for Startups",
@@ -1520,36 +1192,12 @@
     "date": "2026-10-08"
   },
   {
-    "slug": "startup-marketing-consulting",
-    "category": "service",
-    "title": "Startup Digital Marketing Consulting",
-    "excerpt": "Move your startup’s digital marketing forward with senior operating ownership built around your highest-priority goals. Veep scopes the marketing mandate and assigns vetted operators to own go-to-market, growth.",
-    "description": "Startup Digital Marketing Consulting from Veep assigns vetted senior operators to go-to-market execution, growth strategy, and hands-on marketing ownership.",
-    "date": "2026-09-08"
-  },
-  {
     "slug": "strategic-cfo",
     "category": "service",
     "title": "Strategic CFO for High-Impact Decisions",
     "excerpt": "Move beyond financial reporting with senior-level CFO guidance built around the decisions that shape growth. Veep scopes the capital readiness mandate and assigns vetted operators to own forecasting, capital strategy.",
     "description": "Access a vetted Strategic CFO through Veep for financial strategy, forecasting, fundraising, and hands-on execution without an immediate permanent hire.",
     "date": "2026-09-08"
-  },
-  {
-    "slug": "strategic-consulting-services",
-    "category": "service",
-    "title": "Strategic Consulting: Services",
-    "excerpt": "Veep provides senior operating ownership for founder-led and growing companies facing urgent strategic priorities. Instead of leaving recommendations with your team, operators own delivery across strategy, finance.",
-    "description": "Strategic Consulting: Services from Veep assign vetted senior operators to strategy, finance, operations, and urgent priorities.",
-    "date": "2026-10-30"
-  },
-  {
-    "slug": "strategic-exit",
-    "category": "service",
-    "title": "Strategic Exit Advisors for Critical Decisions",
-    "excerpt": "Veep helps founders, CEOs, and leadership teams navigate high-stakes transitions with senior operators who bring judgment, execution, and continuity to critical work. From strategy and operations to finance.",
-    "description": "Strategic Exit Advisors from Veep provide senior ownership for urgent strategy, operations, finance, and transition work without an immediate permanent hire.",
-    "date": "2026-10-23"
   },
   {
     "slug": "strategic-operations-consultant",
