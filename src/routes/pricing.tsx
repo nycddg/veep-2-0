@@ -308,13 +308,37 @@ function Page() {
               </div>
             ))}
           </div>
-          <div className="mt-8">
+          <div className="mt-8 flex flex-col items-start gap-3">
             <Link
               to="/faq"
               className="group motion-link inline-flex items-center gap-2 text-sm text-cream/90 hover:text-cream underline underline-offset-8 hover:underline-offset-4 decoration-white/30 hover:decoration-white/70"
             >
               See the full FAQ <ArrowRight size={14} className="motion-arrow" />
             </Link>
+            <a
+              href="/feeds/blog/fractional-marketplace-vs-operating-partner"
+              className="group motion-link inline-flex items-center gap-2 text-sm text-cream/90 hover:text-cream underline underline-offset-8 hover:underline-offset-4 decoration-white/30 hover:decoration-white/70"
+            >
+              Marketplace or managed operating partner? Compare the two models <ArrowRight size={14} className="motion-arrow" />
+            </a>
+            <a
+              href="/feeds/blog/fixed-price-fractional-executives-no-hourly-billing"
+              className="group motion-link inline-flex items-center gap-2 text-sm text-cream/90 hover:text-cream underline underline-offset-8 hover:underline-offset-4 decoration-white/30 hover:decoration-white/70"
+            >
+              Fixed monthly pricing with no hourly billing <ArrowRight size={14} className="motion-arrow" />
+            </a>
+            <a
+              href="/feeds/blog/fractional-executive-30-day-guarantee"
+              className="group motion-link inline-flex items-center gap-2 text-sm text-cream/90 hover:text-cream underline underline-offset-8 hover:underline-offset-4 decoration-white/30 hover:decoration-white/70"
+            >
+              How the 30-day guarantee works <ArrowRight size={14} className="motion-arrow" />
+            </a>
+            <a
+              href="/feeds/blog/fractional-coo-cost-per-month"
+              className="group motion-link inline-flex items-center gap-2 text-sm text-cream/90 hover:text-cream underline underline-offset-8 hover:underline-offset-4 decoration-white/30 hover:decoration-white/70"
+            >
+              What a fractional COO costs per month <ArrowRight size={14} className="motion-arrow" />
+            </a>
           </div>
         </div>
       </section>
