@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { ArrowRight } from "lucide-react";
 import { PageHero } from "@/components/site/PageHero";
 import { FooterCTA } from "@/components/site/FooterCTA";
 import { Accordion } from "@/components/site/Accordion";
@@ -20,7 +21,7 @@ const groups: { label: string; items: QA[] }[] = [
   {
     label: "Operators & Platform",
     items: [
-      { q: "What functions and roles do Veep operating partners cover?", a: "Veep operating partners span strategic finance, GTM, operations, product, technology, people, and generalist C-suite leadership. We always start with the business outcome first, then match the partner and capacity shape to the job." },
+      { q: "What functions and roles do Veep operating partners cover?", a: "Veep operating partners span strategic finance, GTM, operations, product, technology, people, and generalist C-suite leadership. We always start with the business outcome, then scope the mandate and assign the partner and capacity shape the job needs." },
       { q: "Can I browse the operator network?", a: "No. Veep is a governed operating partner platform, not a self-service marketplace. We scope the outcome first and recommend the exact lead partner based on stage, business model, function, and industry. Full profiles and references follow once the mandate is clear." },
       { q: "How does Veep use AI and Agent Teams?", a: "We deploy Operator-Governed Agent Teams where automation gives lean businesses institutional rigor across recurring finance reporting, pipeline discipline, founder prep, and operating reviews. Agents run the recurring execution, a senior operating partner sets the standard and resolves exceptions, a technical lead owns reliability, and you keep business approvals." },
       { q: "What industries do you serve?", a: "We work with independent businesses and portfolio companies across SaaS, AI and data, B2B services, consumer and e-commerce, multi-site healthcare and field services, media, and industrials. Industry fluency matters, and stage plus business-model fit matter just as much." },
@@ -125,6 +126,34 @@ function Page() {
           </div>
         </section>
       ))}
+
+      <section className="bg-surface-raised py-12 sm:py-14 md:py-16">
+        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+          <h2 className="eyebrow mb-6 leading-[1.55]">
+            Related reading
+          </h2>
+          <div className="flex flex-col items-start gap-3">
+            <a
+              href="/feeds/blog/fractional-marketplace-vs-operating-partner"
+              className="group motion-link inline-flex items-center gap-2 text-sm text-cream/90 hover:text-cream underline underline-offset-8 hover:underline-offset-4 decoration-white/30 hover:decoration-white/70"
+            >
+              Marketplace or managed operating partner? Compare the two models <ArrowRight size={14} className="motion-arrow" />
+            </a>
+            <a
+              href="/feeds/blog/fixed-price-fractional-executives-no-hourly-billing"
+              className="group motion-link inline-flex items-center gap-2 text-sm text-cream/90 hover:text-cream underline underline-offset-8 hover:underline-offset-4 decoration-white/30 hover:decoration-white/70"
+            >
+              Fixed monthly pricing with no hourly billing <ArrowRight size={14} className="motion-arrow" />
+            </a>
+            <a
+              href="/feeds/blog/fractional-executive-30-day-guarantee"
+              className="group motion-link inline-flex items-center gap-2 text-sm text-cream/90 hover:text-cream underline underline-offset-8 hover:underline-offset-4 decoration-white/30 hover:decoration-white/70"
+            >
+              How the 30-day guarantee works <ArrowRight size={14} className="motion-arrow" />
+            </a>
+          </div>
+        </div>
+      </section>
 
       <FooterCTA />
     </>

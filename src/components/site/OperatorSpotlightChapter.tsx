@@ -21,7 +21,7 @@ const networkImpact = [
 
 export function OperatorSpotlightChapter({
   headline = "Every operator has held the seat.",
-  sub = "The same caliber of CFOs, CROs, COOs, and GMs top investment firms deploy into their portfolios. Matched to your stage and backed by Veep playbooks and AI workflows. No juniors. No career consultants.",
+  sub = "The same caliber of CFOs, CROs, COOs, and GMs top investment firms deploy into their portfolios. Scoped to your stage and backed by Veep playbooks and AI workflows. No juniors. No career consultants.",
   operators = spotlightOperators,
   hideDetailsOnMobile = false,
 }: {
