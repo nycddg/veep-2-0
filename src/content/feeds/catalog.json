@@ -130,10 +130,10 @@
   {
     "slug": "fractional-consulting",
     "category": "blog",
-    "title": "Fractional Consulting",
-    "excerpt": "Founders don't run out of ideas. They run out of hands.",
-    "description": "Discover what fractional consulting is and how it compares to interim, advisory, and project-based models. Explore costs, pros, cons, and how to choose the right partner.",
-    "date": "2026-09-27"
+    "title": "Fractional Consulting: Government, Ops, and Growth",
+    "excerpt": "Fractional consulting is part-time senior leadership that owns a function or priority: finance, operations, growth, or another seat you cannot fill full-time yet. Hire it when the work is ongoing. For government contractors, that often means a fractional CFO or ops owner who can live with FAR, DCAA, and contract cash flow, not a generalist with a slide deck.",
+    "description": "What fractional consulting is, how it works for government contractors, and when to hire vs interim. Comparison table, ops, growth, and FAQs.",
+    "date": "2026-12-22"
   },
   {
     "slug": "fractional-controller",
@@ -706,18 +706,18 @@
   {
     "slug": "fractional-chief-ai-officer",
     "category": "service",
-    "title": "Fractional Chief AI Officer (CAIO) Leadership",
-    "excerpt": "Senior AI leadership without waiting for a permanent executive hire. Veep scopes the AI mandate and assigns vetted operators who turn AI opportunities into owned priorities, from workflow design and data analysis to.",
-    "description": "Put a Fractional Chief AI Officer on AI strategy, workflow design, and hands-on oversight. Veep scopes the AI mandate and assigns a vetted senior operator within 72 hours.",
-    "date": "2026-11-14"
+    "title": "Fractional Chief AI Officer (CAIO): What They Do",
+    "excerpt": "A fractional Chief AI Officer (CAIO) is a part-time senior operator who owns how the company uses AI: which work gets automated, which tools are allowed, how risk is governed, and whether the results pay back. Hire one when AI is spreading across teams with nobody senior on the hook.",
+    "description": "Hire a fractional Chief AI Officer (CAIO) for strategy, governance, and owned workflows. Compare vs a CTO, costs, remote coverage, and FAQs.",
+    "date": "2026-12-22"
   },
   {
     "slug": "fractional-chief-compliance-officer",
     "category": "service",
-    "title": "Fractional Chief Compliance Officer",
-    "excerpt": "Senior compliance ownership without waiting for a permanent executive hire. Veep scopes the compliance mandate and assigns vetted operators to take responsibility for urgent compliance priorities, strengthen oversight.",
-    "description": "Fractional Chief Compliance Officer support from vetted senior operators. Move compliance priorities forward with scoped mandates, hands-on ownership, and a 30-day guarantee.",
-    "date": "2026-10-20"
+    "title": "Fractional Chief Compliance Officer Services",
+    "excerpt": "A fractional Chief Compliance Officer provides senior compliance leadership part-time: policies, risk oversight, training, board reporting, and the operating rhythm that keeps a program alive. Hire one when compliance work has no owner and a full-time CCO is not justified yet, including many fintech and other regulated companies.",
+    "description": "Fractional chief compliance officer services: what a CCO owns, when fintech should hire versus full-time. Comparison table, costs, and FAQs.",
+    "date": "2026-12-22"
   },
   {
     "slug": "fractional-chief-staff",
@@ -818,10 +818,10 @@
   {
     "slug": "fractional-talent",
     "category": "service",
-    "title": "Fractional Talent for Critical Work",
-    "excerpt": "Veep scopes the mandate for founder-led and growing companies and assigns experienced operators to own urgent finance, go-to-market, operations, product, people, fundraising, and strategy priorities. Instead of waiting.",
-    "description": "Fractional talent for finance, GTM, operations, product, and strategy. Veep scopes the mandate and assigns senior operators to urgent work, with fit protection.",
-    "date": "2026-10-20"
+    "title": "Fractional Talent vs Interim Executives: How to Hire",
+    "excerpt": "Fractional talent is senior operating capacity you buy part-time: a CFO, COO, CMO, CIO, product lead, or people leader who owns a defined job without a full-time hire. Hire fractional when the work is ongoing and part-time. Hire interim when a seat is vacant and needs a full-time owner until a permanent hire lands.",
+    "description": "Compare fractional talent with interim executives, consultants, and full-time hires. Cover cities, HR, product, continuity, costs, and FAQs.",
+    "date": "2026-12-22"
   },
   {
     "slug": "funding-consultant",
@@ -1034,10 +1034,10 @@
   {
     "slug": "organizational-design-consultants",
     "category": "service",
-    "title": "Organizational Design Consulting Consultants",
-    "excerpt": "Veep helps founder-led and growth-stage companies clarify ownership, strengthen operating capacity, and move critical organizational work forward. Vetted senior operators step into finance, go-to-market, operations.",
-    "description": "Organizational design consulting consultants from Veep help US companies clarify ownership, strengthen teams, and execute critical work with vetted senior operators.",
-    "date": "2026-08-26"
+    "title": "Organizational Design Consultants: What They Do",
+    "excerpt": "Organizational design consultants help a company decide how work, decision rights, roles, and reporting should fit together so the business can actually run. Hire one when the structure is the problem. If the chart is clear and work still stalls, you need an operator who owns the job, not another model of the org.",
+    "description": "What organizational design consultants do, how firms differ, and when to hire an operator instead. Comparison table, professional services, FAQs.",
+    "date": "2026-12-22"
   },
   {
     "slug": "outsource-hr-services",
