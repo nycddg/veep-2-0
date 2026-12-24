@@ -26,10 +26,10 @@
   {
     "slug": "cxo-advisor",
     "category": "blog",
-    "title": "CXO Advisor Services",
-    "excerpt": "Growing companies hit a familiar wall. Revenue is climbing, complexity is multiplying, and suddenly there's a fundraise to prepare for, a GTM motion that's stalled, or a finance function held together with spreadsheets.",
-    "description": "Discover CXO advisor services and how fractional executive guidance can boost strategy, leadership, and growth. Learn engagement models and how to choose the right partner today.",
-    "date": "2026-09-18"
+    "title": "CXO Advisor: Meaning, Services, When to Hire",
+    "excerpt": "A CXO advisor is a senior operator who steps into a chief-level seat (CFO, CMO, COO, CRO, CTO or similar) as a consultant, fractional executive, or interim leader, so the company gets C-suite judgment without waiting out a permanent search. CXO means Chief X Officer. It is not the same as a Chief Experience Officer, and it is not a stock-research brand. Hire one when a function has no owner and the next 90 days cannot wait.",
+    "description": "A CXO advisor is a chief-level operator (CFO, CMO, COO). Meaning vs Chief Experience Officer, services vs search, table, FAQs, when to hire.",
+    "date": "2026-12-23"
   },
   {
     "slug": "financial-consultant-startups",
@@ -290,10 +290,10 @@
   {
     "slug": "ai-strategy-consulting-services",
     "category": "service",
-    "title": "AI Strategy Consulting for Enterprises",
-    "excerpt": "Turn AI ambition into accountable execution with strategy consulting designed for complex enterprises. Veep scopes the AI mandate, clarifies ownership, and assigns experienced operators to improve workflows and move.",
-    "description": "AI strategy consulting for enterprises from Veep. Identify high-impact opportunities, improve workflows, and add senior operating capacity without permanent hiring.",
-    "date": "2026-09-28"
+    "title": "Enterprise AI Strategy Consulting Services",
+    "excerpt": "Enterprise AI strategy consulting is the work of deciding where AI is worth the investment, who owns it, and how it reaches production without becoming a slide deck or a shadow IT project. Hire a strategy firm when you need a roadmap. Hire an operator when pilots are stalling and nobody senior owns the first workflows that have to run every week.",
+    "description": "Enterprise AI strategy consulting: what it includes, why pilots stall, vs implementation and operator-owned workflows. Table, Veep AI, FAQs.",
+    "date": "2026-12-23"
   },
   {
     "slug": "b2b-fractional-cmo",
@@ -347,7 +347,7 @@
     "slug": "business-consulting-strategic-planning",
     "category": "service",
     "title": "Business Strategic Planning Consulting Guide",
-    "excerpt": "Build clarity, ownership, and momentum around your company’s most important priorities. This guide explains how strategic planning consulting can help founders and executive teams move from unresolved initiatives to.",
+    "excerpt": "Build clarity, ownership, and momentum around your company\u2019s most important priorities. This guide explains how strategic planning consulting can help founders and executive teams move from unresolved initiatives to.",
     "description": "Explore business strategic planning consulting for clearer priorities, senior operating ownership, and hands-on execution before a permanent executive hire.",
     "date": "2026-11-26"
   },
@@ -420,7 +420,7 @@
     "category": "service",
     "title": "CEO Advisory Services for Critical Work",
     "excerpt": "Veep scopes the mandate for founders and CEOs and assigns experienced operators to own urgent priorities across finance, go-to-market, operations, product, people, fundraising, and strategy. Instead of waiting for a.",
-    "description": "CEO advisory services from Veep put vetted senior operators on founders’ urgent finance, GTM, operations, product, people, fundraising, and strategy work.",
+    "description": "CEO advisory services from Veep put vetted senior operators on founders\u2019 urgent finance, GTM, operations, product, people, fundraising, and strategy work.",
     "date": "2026-10-18"
   },
   {
@@ -435,7 +435,7 @@
     "slug": "cfo-assist",
     "category": "service",
     "title": "CFO Assist for Critical Growth Work",
-    "excerpt": "Move finance priorities forward with senior operating ownership scoped to your company’s needs. CFO Assist scopes the finance mandate for founder-led and growth-stage companies and assigns vetted operators to own urgent.",
+    "excerpt": "Move finance priorities forward with senior operating ownership scoped to your company\u2019s needs. CFO Assist scopes the finance mandate for founder-led and growth-stage companies and assigns vetted operators to own urgent.",
     "description": "CFO Assist puts vetted senior operators on finance leadership, with mandates scoped in 72 hours and a 30-day guarantee.",
     "date": "2026-08-27"
   },
@@ -467,9 +467,9 @@
     "slug": "chief-marketing-officer-consultant",
     "category": "service",
     "title": "Chief Marketing Officer Consultant vs Fractional CMO",
-    "excerpt": "Compare a chief marketing officer consultant with a fractional CMO and understand which model fits your company’s needs. Veep scopes the marketing mandate and assigns vetted senior operators who own go-to-market.",
-    "description": "Compare a chief marketing officer consultant vs fractional CMO. Explore senior marketing leadership, hands-on execution, and ownership without permanent hiring.",
-    "date": "2026-08-24"
+    "excerpt": "A chief marketing officer consultant is an outside marketing expert who diagnoses what is holding growth back and recommends a plan, usually without taking the CMO seat. Hire one when you need a bounded answer. If campaigns are running and nobody senior owns pipeline, budget and the agencies, hire a fractional CMO, not another consultant.",
+    "description": "A chief marketing officer consultant advises; a fractional CMO owns the seat. Compare consultant, advisor, agency, and full-time. Table, FAQs.",
+    "date": "2026-12-23"
   },
   {
     "slug": "consulting-cio",
@@ -644,7 +644,7 @@
     "category": "service",
     "title": "Fractional CFO in Dallas",
     "excerpt": "Senior financial leadership without waiting for a permanent hire. Veep scopes the finance mandate for Dallas founder-led and growing companies and assigns vetted operators to own finance priorities, improve visibility.",
-    "description": "Find a fractional CFO in Dallas through Veep’s vetted senior operators. Get hands-on finance leadership, fundraising readiness, and capital readiness mandates.",
+    "description": "Find a fractional CFO in Dallas through Veep\u2019s vetted senior operators. Get hands-on finance leadership, fundraising readiness, and capital readiness mandates.",
     "date": "2026-09-08"
   },
   {
@@ -692,7 +692,7 @@
     "category": "service",
     "title": "Fractional CFO in San Francisco",
     "excerpt": "Senior financial leadership without waiting for a permanent hire. Veep scopes the finance mandate for San Francisco founders and growth-stage companies and assigns vetted operators to own forecasting, planning.",
-    "description": "Find a fractional CFO in San Francisco through Veep’s invite-only senior operators. Get hands-on finance leadership, scoped mandates, and a 30-day guarantee.",
+    "description": "Find a fractional CFO in San Francisco through Veep\u2019s invite-only senior operators. Get hands-on finance leadership, scoped mandates, and a 30-day guarantee.",
     "date": "2026-09-25"
   },
   {
@@ -740,7 +740,7 @@
     "category": "service",
     "title": "Fractional CMO in Dallas",
     "excerpt": "Senior marketing leadership without committing to a permanent executive hire. Veep scopes the marketing mandate and assigns vetted operators to own go-to-market priorities, clarify strategy, improve execution, and.",
-    "description": "Find a fractional CMO in Dallas through Veep’s invite-only operators. Get senior marketing ownership, mandate-based terms, and a 30-day guarantee.",
+    "description": "Find a fractional CMO in Dallas through Veep\u2019s invite-only operators. Get senior marketing ownership, mandate-based terms, and a 30-day guarantee.",
     "date": "2026-09-10"
   },
   {
@@ -764,7 +764,7 @@
     "category": "service",
     "title": "Fractional HR Services: How It Works",
     "excerpt": "Understand how fractional HR support gives growing companies experienced leadership without waiting for a permanent hire. Veep scopes the people mandate for founder-led and investor-backed businesses and assigns vetted.",
-    "description": "Learn how Veep’s fractional HR services put senior operators on growing companies’ urgent people priorities through scoped mandates and hands-on ownership.",
+    "description": "Learn how Veep\u2019s fractional HR services put senior operators on growing companies\u2019 urgent people priorities through scoped mandates and hands-on ownership.",
     "date": "2026-10-10"
   },
   {
@@ -796,7 +796,7 @@
     "category": "service",
     "title": "Fractional Marketing Directors for High-Impact Growth",
     "excerpt": "Experienced marketing leadership without waiting for a permanent executive hire. Veep scopes the marketing mandate and assigns vetted senior operators to own go-to-market priorities, sharpen positioning, build operating.",
-    "description": "Find a fractional marketing director through Veep’s invite-only senior operators. Get hands-on marketing leadership for critical priorities and growth.",
+    "description": "Find a fractional marketing director through Veep\u2019s invite-only senior operators. Get hands-on marketing leadership for critical priorities and growth.",
     "date": "2026-09-30"
   },
   {
@@ -930,10 +930,10 @@
   {
     "slug": "interim-coo",
     "category": "service",
-    "title": "Hire an Interim COO With Confidence",
-    "excerpt": "When critical work is stalled, an interim COO can give founders and CEOs experienced ownership without waiting for a permanent executive hire. Veep scopes the operating mandate and assigns vetted senior operators to own.",
-    "description": "Hire an interim COO through Veep’s invite-only network of vetted senior operators. Get the mandate scoped within 72 hours and an operator deployed in under 10 days.",
-    "date": "2026-09-28"
+    "title": "Hire an Interim COO: Where to Look and When",
+    "excerpt": "An interim COO is a temporary chief operating officer who takes the seat for a defined period: a departure, a search, a post-merger integration, or a stretch when the founder is still the operating system. Hire one when operations cannot wait for a permanent COO. If you need ongoing part-time leadership, that is a fractional or outsourced COO, not an interim.",
+    "description": "Hire an interim COO for a vacancy, close, or 100-day plan. Where to look, platforms, remote coverage, vs fractional, costs, table, and FAQs.",
+    "date": "2026-12-23"
   },
   {
     "slug": "interim-executive-solutions",
@@ -956,7 +956,7 @@
     "category": "service",
     "title": "Interim Human Resources Directors",
     "excerpt": "Veep scopes the people mandate for founder-led and growing companies and assigns vetted interim human resources directors to own urgent people priorities before a permanent hire is made. From organizational design and.",
-    "description": "Find an interim human resources director through Veep’s vetted senior operators. Get senior ownership of urgent people priorities through a scoped mandate.",
+    "description": "Find an interim human resources director through Veep\u2019s vetted senior operators. Get senior ownership of urgent people priorities through a scoped mandate.",
     "date": "2026-10-10"
   },
   {
@@ -995,7 +995,7 @@
     "slug": "management-advisory-services",
     "category": "service",
     "title": "Management Advisory Services (MAS)",
-    "excerpt": "Veep’s Management Advisory Services scope the mandate for founder-led and growth-stage companies and assign vetted senior operators to own urgent priorities across finance, go-to-market, operations, product, people.",
+    "excerpt": "Veep\u2019s Management Advisory Services scope the mandate for founder-led and growth-stage companies and assign vetted senior operators to own urgent priorities across finance, go-to-market, operations, product, people.",
     "description": "Management Advisory Services from Veep assign vetted senior operators to urgent priorities, with scoped mandates, outcome ownership, and a 30-day guarantee.",
     "date": "2026-10-23"
   },
@@ -1010,10 +1010,10 @@
   {
     "slug": "marketing-operations-consultant",
     "category": "service",
-    "title": "Marketing Operations Consultant Consulting",
-    "excerpt": "Move critical marketing work forward with senior operating ownership scoped to your company’s priorities. Veep scopes the marketing mandate and assigns vetted operators to own go-to-market execution, marketing.",
-    "description": "Marketing operations consultant consulting from Veep assigns vetted senior operators to GTM execution, strategy, reporting, and critical work.",
-    "date": "2026-10-07"
+    "title": "Marketing Operations Consultant: What They Do",
+    "excerpt": "A marketing operations consultant is an outside specialist who fixes the systems, data, lead routing and reporting that sit underneath campaigns, so marketing can be trusted and sales gets the right lead in the right window. Hire one when campaigns are running and the numbers still cannot be trusted. If the stack is fine and nobody senior owns the weekly cadence, hire an operator.",
+    "description": "Hiring a marketing operations consultant? See what they do, typical fees, vs agency, and when you need an operator who owns the stack. Table, FAQs.",
+    "date": "2026-12-23"
   },
   {
     "slug": "new-business-consulting",
@@ -1100,7 +1100,7 @@
     "category": "service",
     "title": "Part-Time CEO Chief Executive Officer",
     "excerpt": "Experienced executive ownership without waiting for a permanent hire. Veep scopes the mandate and assigns vetted senior operators to take responsibility for urgent priorities across strategy, operations, finance.",
-    "description": "Find a part-time CEO through Veep’s vetted operator network. Get senior ownership for strategy, operations, finance, and growth without a permanent executive hire.",
+    "description": "Find a part-time CEO through Veep\u2019s vetted operator network. Get senior ownership for strategy, operations, finance, and growth without a permanent executive hire.",
     "date": "2026-09-11"
   },
   {
@@ -1116,7 +1116,7 @@
     "category": "service",
     "title": "Part-Time COO and Chief Operating Officer",
     "excerpt": "Experienced operating leadership without waiting for a permanent executive hire. Veep scopes the operating mandate and assigns vetted senior operators to own cadence, accountability, and cross-functional execution.",
-    "description": "Find a part-time COO or chief operating officer through Veep’s vetted senior operators. Get hands-on ownership, a scoped mandate, and a 30-day guarantee.",
+    "description": "Find a part-time COO or chief operating officer through Veep\u2019s vetted senior operators. Get hands-on ownership, a scoped mandate, and a 30-day guarantee.",
     "date": "2026-10-29"
   },
   {
@@ -1204,7 +1204,7 @@
     "category": "service",
     "title": "Embedded Strategy and Operations Consultant",
     "excerpt": "Veep helps founder-led companies turn urgent strategy and operational priorities into owned, measurable work. Veep also provides portfolio ops capacity for funds without a portfolio ops team, deploying senior operators.",
-    "description": "Veep assigns vetted senior operators to founder-led companies’ strategy and operations work. Get hands-on ownership, scoped mandates, and a 30-day guarantee.",
+    "description": "Veep assigns vetted senior operators to founder-led companies\u2019 strategy and operations work. Get hands-on ownership, scoped mandates, and a 30-day guarantee.",
     "date": "2026-09-09"
   },
   {
