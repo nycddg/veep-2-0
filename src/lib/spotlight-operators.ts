@@ -8,7 +8,6 @@ import jenniferKasperHeadshot from "@/assets/operator-jennifer-kasper.png.asset.
 import seanParkHeadshot from "@/assets/operator-sean-park.png.asset.json";
 import jonathanLevinsonHeadshot from "@/assets/operator-jonathan-levinson.png.asset.json";
 import miguelFerreyraHeadshot from "@/assets/operator-miguel-ferreyra-de-bone.png.asset.json";
-import jessicaDavilaHeadshot from "@/assets/operator-jessica-davila.png.asset.json";
 
 /**
  * Spotlight roster shared by the home OperatorSpotlightRail and the
@@ -114,17 +113,6 @@ export const spotlightOperators = [
     photoPosition: "center 15%",
     photoScale: 1.03,
   },
-  {
-    name: "Jessica Davila",
-    role: "People Operating Partner",
-    priorCompanies: ["TASKRABBIT", "BREAD"],
-    summary:
-      "People strategy leader experienced in guiding companies through rapid scale, acquisition, and leadership change. At TaskRabbit, rebuilt people strategy while scaling from 250 to 500 employees across 9 countries.",
-    chips: ["Marketplace", "Fintech", "Consumer"],
-    photoUrl: jessicaDavilaHeadshot.url,
-    photoPosition: "center 15%",
-    photoScale: 1.03,
-  },
 ];
 
 /** For Funds rail only. Home keeps spotlightOperators order. */
@@ -139,7 +127,6 @@ const FUNDS_LEAD = [
   "Jennifer Kasper",
   "Erika Velazquez",
   "Victoria Kasumu",
-  "Jessica Davila",
 ];
 
 export function operatorsForFunds() {
