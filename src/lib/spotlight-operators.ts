@@ -4,12 +4,10 @@ import elaineBogartHeadshot from "@/assets/operator-elaine-bogart.png.asset.json
 import victoriaKasumuHeadshot from "@/assets/operator-victoria-kasumu.png.asset.json";
 import vanessaKwanHeadshot from "@/assets/operator-vanessa-kwan.png.asset.json";
 import alasdairLloydJonesHeadshot from "@/assets/operator-alasdair-lloyd-jones.png.asset.json";
-import alanPoussaintHeadshot from "@/assets/operator-alan-poussaint.png.asset.json";
 import jenniferKasperHeadshot from "@/assets/operator-jennifer-kasper.png.asset.json";
 import seanParkHeadshot from "@/assets/operator-sean-park.png.asset.json";
 import jonathanLevinsonHeadshot from "@/assets/operator-jonathan-levinson.png.asset.json";
 import miguelFerreyraHeadshot from "@/assets/operator-miguel-ferreyra-de-bone.png.asset.json";
-import jessicaDavilaHeadshot from "@/assets/operator-jessica-davila.png.asset.json";
 
 /**
  * Spotlight roster shared by the home OperatorSpotlightRail and the
@@ -74,17 +72,6 @@ export const spotlightOperators = [
     photoUrl: alasdairLloydJonesHeadshot.url,
   },
   {
-    name: "Alan Poussaint",
-    role: "Finance Operating Partner",
-    priorCompanies: ["ROCKET INTERNET", "KIXIE"],
-    summary:
-      "Transaction-ready finance operator with private equity roots and marketplace scale. Former Principal at Lincolnshire Management ($1.8B AUM), then CFO of a Rocket Internet portfolio company during the build of Indonesia's largest e-commerce platform.",
-    chips: ["Tech", "SaaS", "Private Capital"],
-    photoUrl: alanPoussaintHeadshot.url,
-    photoPosition: "center 15%",
-    photoScale: 1.03,
-  },
-  {
     name: "Jennifer Kasper",
     role: "Growth Operating Partner",
     priorCompanies: ["LVMH", "MACY'S"],
@@ -126,22 +113,10 @@ export const spotlightOperators = [
     photoPosition: "center 15%",
     photoScale: 1.03,
   },
-  {
-    name: "Jessica Davila",
-    role: "People Operating Partner",
-    priorCompanies: ["TASKRABBIT", "BREAD"],
-    summary:
-      "People strategy leader experienced in guiding companies through rapid scale, acquisition, and leadership change. At TaskRabbit, rebuilt people strategy while scaling from 250 to 500 employees across 9 countries.",
-    chips: ["Marketplace", "Fintech", "Consumer"],
-    photoUrl: jessicaDavilaHeadshot.url,
-    photoPosition: "center 15%",
-    photoScale: 1.03,
-  },
 ];
 
 /** For Funds rail only. Home keeps spotlightOperators order. */
 const FUNDS_LEAD = [
-  "Alan Poussaint",
   "Sean Park",
   "Jian Yang",
   "Elaine Bogart",
@@ -152,7 +127,6 @@ const FUNDS_LEAD = [
   "Jennifer Kasper",
   "Erika Velazquez",
   "Victoria Kasumu",
-  "Jessica Davila",
 ];
 
 export function operatorsForFunds() {

@@ -150,7 +150,7 @@ export const seedAvailability: Availability = {
 };
 
 export const seedProfile: OperatorProfile = {
-  name: "Alan Poussaint",
+  name: "Jonathan Levinson",
   headline: "Finance operator for founder-led manufacturers and logistics businesses",
   photo: headshot.url,
   highlights: [
