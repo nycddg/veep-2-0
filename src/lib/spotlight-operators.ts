@@ -4,7 +4,6 @@ import elaineBogartHeadshot from "@/assets/operator-elaine-bogart.png.asset.json
 import victoriaKasumuHeadshot from "@/assets/operator-victoria-kasumu.png.asset.json";
 import vanessaKwanHeadshot from "@/assets/operator-vanessa-kwan.png.asset.json";
 import alasdairLloydJonesHeadshot from "@/assets/operator-alasdair-lloyd-jones.png.asset.json";
-import alanPoussaintHeadshot from "@/assets/operator-alan-poussaint.png.asset.json";
 import jenniferKasperHeadshot from "@/assets/operator-jennifer-kasper.png.asset.json";
 import seanParkHeadshot from "@/assets/operator-sean-park.png.asset.json";
 import jonathanLevinsonHeadshot from "@/assets/operator-jonathan-levinson.png.asset.json";
@@ -74,17 +73,6 @@ export const spotlightOperators = [
     photoUrl: alasdairLloydJonesHeadshot.url,
   },
   {
-    name: "Alan Poussaint",
-    role: "Finance Operating Partner",
-    priorCompanies: ["ROCKET INTERNET", "KIXIE"],
-    summary:
-      "Transaction-ready finance operator with private equity roots and marketplace scale. Former Principal at Lincolnshire Management ($1.8B AUM), then CFO of a Rocket Internet portfolio company during the build of Indonesia's largest e-commerce platform.",
-    chips: ["Tech", "SaaS", "Private Capital"],
-    photoUrl: alanPoussaintHeadshot.url,
-    photoPosition: "center 15%",
-    photoScale: 1.03,
-  },
-  {
     name: "Jennifer Kasper",
     role: "Growth Operating Partner",
     priorCompanies: ["LVMH", "MACY'S"],
@@ -141,7 +129,6 @@ export const spotlightOperators = [
 
 /** For Funds rail only. Home keeps spotlightOperators order. */
 const FUNDS_LEAD = [
-  "Alan Poussaint",
   "Sean Park",
   "Jian Yang",
   "Elaine Bogart",

@@ -8,7 +8,7 @@ import type {
   Proposal,
   TeamMember,
 } from "./types";
-import operatorAlan from "@/assets/operator-alan-poussaint.png.asset.json";
+import operatorJonathan from "@/assets/operator-jonathan-levinson.png.asset.json";
 import operatorErika from "@/assets/operator-erika-velazquez.png.asset.json";
 
 export const account = { name: "Acme Capital", type: "fund" as const };
@@ -146,9 +146,9 @@ export const seedEngagements: Engagement[] = [
     end: rel(122),
     state: "Active",
     operator: {
-      name: "Alan Poussaint",
+      name: "Jonathan Levinson",
       headline: "Finance operator — manufacturing and logistics",
-      photo: operatorAlan.url,
+      photo: operatorJonathan.url,
     },
     csContact: "Dana Reyes · Client Success",
     goals: [
@@ -161,8 +161,8 @@ export const seedEngagements: Engagement[] = [
       { name: "Reporting pack v3.xlsx", href: "#" },
     ],
     updates: [
-      { id: "cu-1", date: rel(-4), author: "Alan Poussaint", body: "Close finished day 9. Two reconciliations still manual; automating next week." },
-      { id: "cu-2", date: rel(-11), author: "Alan Poussaint", body: "Lender pack delivered. Controller shortlist down to three candidates." },
+      { id: "cu-1", date: rel(-4), author: "Jonathan Levinson", body: "Close finished day 9. Two reconciliations still manual; automating next week." },
+      { id: "cu-2", date: rel(-11), author: "Jonathan Levinson", body: "Lender pack delivered. Controller shortlist down to three candidates." },
     ],
     requests: [],
   },
@@ -189,7 +189,7 @@ export const seedEngagements: Engagement[] = [
 
 export const seedTeam: TeamMember[] = [
   { id: "tm-1", name: "Dana Reyes", email: "dana@veep.co", role: "Veep CS", status: "Active" },
-  { id: "tm-2", name: "Alan Poussaint", email: "operator@veep.co", role: "Operator", status: "Active" },
+  { id: "tm-2", name: "Jonathan Levinson", email: "operator@veep.co", role: "Operator", status: "Active" },
   { id: "tm-3", name: "Priya Raman", email: "priya@acmecapital.com", role: "Admin", status: "Active" },
   { id: "tm-4", name: "Tom Whitfield", email: "tom@northwindmfg.com", role: "Viewer", status: "Active" },
 ];

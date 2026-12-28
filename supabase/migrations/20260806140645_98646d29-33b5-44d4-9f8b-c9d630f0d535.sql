@@ -377,7 +377,7 @@ INSERT INTO public.companies (id, name, domain, slug, plan, status, is_demo, sou
 ('a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a12', 'Blue River Foods', 'blueriverfoods.com', 'blueriver', 'standard', 'active', true, 'demo');
 
 INSERT INTO public.operators (id, name, headline, photo_url, highlights, functions, industries, stages, proof_points, preferences, linkedin, marketing_opt_in, is_demo, source) VALUES
-('a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a21', 'Alan Poussaint', 'Finance operator for founder-led manufacturers and logistics businesses', '/assets/headshots/operator-headshot.webp', ARRAY[
+('a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a21', 'Jonathan Levinson', 'Finance operator for founder-led manufacturers and logistics businesses', '/assets/headshots/operator-headshot.webp', ARRAY[
   'Took three companies from founder-run bookkeeping to audit-ready close',
   'Carried lender and board reporting through two refinancings',
   'Hired and handed off to four permanent finance leaders'
@@ -456,11 +456,11 @@ INSERT INTO public.proposals (company_id, job_id, name, sent_on, status, commerc
 ], true, 'demo');
 
 INSERT INTO public.engagements (company_id, operator_id, job_id, offer_type, start_date, end_date, state, operator_summary, cs_contact, goals, files, updates, requests, is_demo, source) VALUES
-('a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11', 'a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a21', 'a0eebc99-9c0b-4ef8-bb6d-6bb9bd380b11', 'Operator', CURRENT_DATE - INTERVAL '58 days', CURRENT_DATE + INTERVAL '122 days', 'Active', jsonb_build_object('name', 'Alan Poussaint', 'headline', 'Finance operator — manufacturing and logistics', 'photo', '/assets/headshots/operator-alan-poussaint.png'), 'Dana Reyes · Client Success', ARRAY[
+('a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11', 'a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a21', 'a0eebc99-9c0b-4ef8-bb6d-6bb9bd380b11', 'Operator', CURRENT_DATE - INTERVAL '58 days', CURRENT_DATE + INTERVAL '122 days', 'Active', jsonb_build_object('name', 'Jonathan Levinson', 'headline', 'Finance operator — manufacturing and logistics', 'photo', '/assets/headshots/operator-jonathan-levinson.webp'), 'Dana Reyes · Client Success', ARRAY[
   'Close inside 7 business days by month three',
   'One reporting pack the board and lender both trust',
   'Permanent controller hired and onboarded'
-], jsonb_build_array(jsonb_build_object('name', 'SOW — Interim VP Finance.pdf', 'href', '#'), jsonb_build_object('name', 'Reporting pack v3.xlsx', 'href', '#')), jsonb_build_array(jsonb_build_object('id', 'cu-1', 'date', (CURRENT_DATE - INTERVAL '4 days')::text, 'author', 'Alan Poussaint', 'body', 'Close finished day 9. Two reconciliations still manual; automating next week.'), jsonb_build_object('id', 'cu-2', 'date', (CURRENT_DATE - INTERVAL '11 days')::text, 'author', 'Alan Poussaint', 'body', 'Lender pack delivered. Controller shortlist down to three candidates.')), '[]'::jsonb, true, 'demo'),
+], jsonb_build_array(jsonb_build_object('name', 'SOW — Interim VP Finance.pdf', 'href', '#'), jsonb_build_object('name', 'Reporting pack v3.xlsx', 'href', '#')), jsonb_build_array(jsonb_build_object('id', 'cu-1', 'date', (CURRENT_DATE - INTERVAL '4 days')::text, 'author', 'Jonathan Levinson', 'body', 'Close finished day 9. Two reconciliations still manual; automating next week.'), jsonb_build_object('id', 'cu-2', 'date', (CURRENT_DATE - INTERVAL '11 days')::text, 'author', 'Jonathan Levinson', 'body', 'Lender pack delivered. Controller shortlist down to three candidates.')), '[]'::jsonb, true, 'demo'),
 ('a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a12', 'a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a21', 'a0eebc99-9c0b-4ef8-bb6d-6bb9bd380b12', 'Sprint', CURRENT_DATE - INTERVAL '250 days', CURRENT_DATE - INTERVAL '166 days', 'Past', jsonb_build_object('name', 'Erika Velazquez', 'headline', 'Supply chain operator — food and beverage', 'photo', '/assets/headshots/operator-erika-velazquez.png'), 'Marcus Hale · Client Success', ARRAY['Co-man transition without a service interruption'], jsonb_build_array(jsonb_build_object('name', 'Sprint closeout.pdf', 'href', '#')), '[]'::jsonb, '[]'::jsonb, true, 'demo');
 
 INSERT INTO public.invoices (company_id, number, period, amount, status, is_demo, source) VALUES
@@ -478,6 +478,6 @@ INSERT INTO public.documents (company_id, name, kind, status, dated, is_demo, so
 
 INSERT INTO public.team_members (company_id, operator_id, name, email, role, status, is_demo, source) VALUES
 (NULL, 'a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a21', 'Dana Reyes', 'dana@veep.co', 'Veep CS', 'Active', true, 'demo'),
-(NULL, 'a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a21', 'Alan Poussaint', 'operator@veep.co', 'Operator', 'Active', true, 'demo'),
+(NULL, 'a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a21', 'Jonathan Levinson', 'operator@veep.co', 'Operator', 'Active', true, 'demo'),
 ('a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11', NULL, 'Priya Raman', 'priya@acmecapital.com', 'Admin', 'Active', true, 'demo'),
 ('a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11', NULL, 'Tom Whitfield', 'tom@northwindmfg.com', 'Viewer', 'Active', true, 'demo');
