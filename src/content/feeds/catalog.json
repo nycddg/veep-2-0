@@ -10,10 +10,10 @@
   {
     "slug": "business-management-consultant",
     "category": "blog",
-    "title": "Business Management Consultant Services",
-    "excerpt": "Most founders don't need another slide deck. They need someone to actually run the fundraise model, fix the broken sales process, or rebuild the org chart - and then stay long enough to make sure it sticks.",
-    "description": "Discover what business management consultant services include, average fees, CMC certification value, and how to choose the right expert for your company.",
-    "date": "2026-11-08"
+    "title": "Business Management Consultant: Role, Cost, When",
+    "excerpt": "A business management consultant is an outside expert who studies how the company is run, across strategy, operations, finance, and people, and recommends how to run it better. Hire one when the leadership team disagrees on the diagnosis. If the diagnosis is clear and the work still sits, hire an operator.",
+    "description": "What a business management consultant does, typical US cost, CMC certification, vs operators and fractional executives. Table, signals, FAQs.",
+    "date": "2026-12-28"
   },
   {
     "slug": "business-transition-planning",
@@ -546,10 +546,10 @@
   {
     "slug": "exit-advisors",
     "category": "service",
-    "title": "Exit Advisors: Merger and Acquisitions",
-    "excerpt": "Veep scopes the transaction mandate for founder-led and investor-backed companies and assigns vetted senior operators to own critical finance, strategy, operations, and go-to-market work around a merger or acquisition.",
-    "description": "Veep assigns vetted senior operators to merger and acquisition priorities across finance, strategy, operations, and integration work.",
-    "date": "2026-11-19"
+    "title": "Exit Advisors: What They Do and When You Need One",
+    "excerpt": "An exit advisor is the person or firm an owner hires around a sale, merger, or other way out of the company. Some run the sale. Some write a multi-year readiness plan. Hire the one that matches the job. If you need senior people inside the company owning diligence, reporting, and integration, that is an operator, not a broker.",
+    "description": "What business exit advisors do in a sale or readiness plan. Compare planner vs M&A advisor vs operator, senior involvement, cost, table, FAQs.",
+    "date": "2026-12-28"
   },
   {
     "slug": "exit-planning-advisors",
@@ -586,10 +586,10 @@
   {
     "slug": "financial-due-diligence-services",
     "category": "service",
-    "title": "Financial Due Diligence & Transaction Advisory",
-    "excerpt": "Make high-stakes transactions easier to evaluate with focused financial due diligence and transaction advisory support. Veep gives founder-led, owner-led, investor-backed, and portfolio companies senior.",
-    "description": "Financial due diligence and transaction advisory support from Veep. Vetted senior operators own critical work through scoped mandates and hands-on execution.",
-    "date": "2026-09-03"
+    "title": "Financial Due Diligence: What It Covers and When",
+    "excerpt": "Financial due diligence is a review of a company's numbers, quality of earnings, working capital, and related risks so a buyer, seller, or lender can decide whether to proceed. Transaction advisory is the broader wrapper: that review plus the modeling, prep, and deal support around the decision. Hire a diligence firm to examine the target. Hire an operator when your own books, forecast, or founder-led sales will not survive that exam.",
+    "description": "Financial due diligence and transaction advisory: quality of earnings, working capital, commercial vs FDD, founder-led sales, table, and FAQs.",
+    "date": "2026-12-28"
   },
   {
     "slug": "fractional-cdo",
@@ -1162,18 +1162,18 @@
   {
     "slug": "startup-business-consultant",
     "category": "service",
-    "title": "Startup Business Consultant to Hire",
-    "excerpt": "When critical work cannot wait for a permanent executive hire, Veep scopes the mandate and assigns vetted senior operators who take ownership and deliver. From finance and go-to-market to product, people, and strategy.",
-    "description": "Hire a startup business consultant through Veep. Get a vetted senior operator, a mandate scoped within 72 hours, deployment in under 10 days, and a 30-day guarantee.",
-    "date": "2026-09-25"
+    "title": "Startup Business Consultant: What They Do and When",
+    "excerpt": "A startup business consultant is an outside expert you hire to diagnose a specific gap, usually in operations, finance, fundraising, people, or go-to-market, and leave you a plan. Hire one when you cannot name the constraint. If you already know the work and nobody senior has time to run it, hire an operator.",
+    "description": "Hiring a startup business consultant? See what they do, typical cost, vs operators, and when you need one who owns the work. Table and FAQs.",
+    "date": "2026-12-28"
   },
   {
     "slug": "startup-experts",
     "category": "service",
-    "title": "Experts for Startups",
-    "excerpt": "Move critical work forward with vetted senior operators who step into urgent finance, go-to-market, operations, product, people, fundraising, and strategy priorities. Veep gives founder-led and growth-stage companies.",
-    "description": "Vetted senior operators for startup finance, GTM, operations, product, people, fundraising, and strategy. Owned delivery with a 30-day guarantee.",
-    "date": "2026-09-24"
+    "title": "Startup Experts: Controllers, Operators, When to Hire",
+    "excerpt": "Startup experts are people who have held the seat at a comparable stage and can own a defined job: a controller close, a growth motion, people operations, or positioning. Hire one when that work has no owner. If you only need a diagnosis, hire a consultant. If you need the work run week to week, hire an operator.",
+    "description": "Startup experts own a job: controller, growth operator, or people ops. Compare vs consultants and marketplaces. Cost, table, signals, and FAQs.",
+    "date": "2026-12-28"
   },
   {
     "slug": "startup-financial-consulting",
